@@ -21,9 +21,11 @@ If y represents the dependent variable and x the independent variable, this rela
 
 # Program :
 
-![image](https://github.com/ramjan1729/Correlation_Regression/assets/103921593/9eb48cbf-8ca3-4cd9-8440-ff45fd98333e)
-
+![image](https://github.com/ramjan1729/Correlation_Regression/assets/103921593/9eb48cbf-8ca3-4cd9-8440-ff45fd98333e)  
 
 # Result
 
+<img width="797" height="675" alt="image" src="https://github.com/user-attachments/assets/1dbfa415-2412-4686-b36f-11f1dd6ffe7d" />
+
 # Output 
+The Correlation and regression for data analysis of objects from feeder using probability distribution are calculated.
